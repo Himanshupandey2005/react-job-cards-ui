@@ -27,7 +27,7 @@ function Cards(props) {
             <h3>{props.pay}</h3>
             <p>{props.location}</p>
           </div>
-          <button>Apply NOW !</button>
+          <button>Apply now</button>
         </div>
 
 

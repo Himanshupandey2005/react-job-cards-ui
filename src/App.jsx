@@ -109,8 +109,12 @@ const App = () => {
    
     <div className='parrent'>
       {
-        jobOpenings.map(function(elem){
-          return <Cards brandLogo={elem.brandLogo} company={elem.companyName} post={elem.post} tag1={elem.tag1} tag2={elem.tag2} datePosted={elem.datePosted} pay={elem.pay}location={elem.location} />
+        jobOpenings.map(function(elem,idx){
+          console.log(idx)
+          return <div key={idx}> 
+            <Cards brandLogo={elem.brandLogo} company={elem.companyName} post={elem.post} tag1={elem.tag1} tag2={elem.tag2} datePosted={elem.datePosted} pay={elem.pay}location={elem.location} />
+       
+          </div>
         })
       }
       
