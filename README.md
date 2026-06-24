@@ -1,21 +1,75 @@
-<<<<<<< HEAD
-# React + Vite
+# 🎴 React Mini Cards
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive React application that displays beautiful profile cards with a clean and modern user interface. This project was built to practice React fundamentals such as components, props, and dynamic rendering.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 https://react-mini-cards.netlify.app/
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive card design
+- Reusable React components
+- Dynamic data rendering
+- Clean and modern UI
+- Beginner-friendly project
+- Fast and lightweight
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# react-job-cards-ui
-Responsive job board UI built with React, CSS, and reusable components.
->>>>>>> 02aa8f58607deea78b17cf14dae589a3467510a7
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+- Netlify
+
+## 📂 Project Structure
+
+```bash
+src/
+├── components/
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/react-mini-cards.git
+```
+
+Move into the project directory:
+
+```bash
+cd react-mini-cards
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 🎯 What I Learned
+
+- Creating reusable React components
+- Passing data through props
+- Rendering data dynamically
+- Organizing React project structure
+- Building responsive layouts
+
+## 📄 License
+
+This project is open source and available under the MIT License.
+
+⭐ If you like this project, don't forget to star the repository!
